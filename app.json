@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "ProfileHub",
+    "slug": "profilehub",
+    "version": "2.4.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#F7F7FA",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.profilehub.app"
+    },
+    "android": {
+      "package": "com.profilehub.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#4F46E5"
+      },
+      "softwareKeyboardLayoutMode": "resize"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow ProfileHub to access your photo library to update your student profile picture."
+        }
+      ],
+      "expo-font"
+    ]
+  }
+}

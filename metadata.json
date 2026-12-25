@@ -1,0 +1,6 @@
+{
+  "name": "ProfileHub",
+  "description": "Manage your student academic profile, technical skills, and display preferences with instant light and dark mode support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

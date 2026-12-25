@@ -1,0 +1,426 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Profile (Dark) — ProfileHub</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2804fa678bf3adba===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#3525CD',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4F46E5',
+        'light-on-primary-container': '#FFFFFF',
+        'light-primary-soft': '#EEF2FF',
+        'light-on-primary-soft': '#312E81',
+        'light-secondary': '#58579B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2DFFF',
+        'light-on-secondary-container': '#1D00A5',
+        'light-tertiary': '#7E3000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-success': '#15803D',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#14532D',
+        'light-background': '#F7F7FA',
+        'light-on-background': '#1B1B24',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#DCD8E5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F2FF',
+        'light-surface-container': '#F0ECF9',
+        'light-surface-container-high': '#EAE6F4',
+        'light-surface-container-highest': '#E4E1EE',
+        'light-on-surface': '#1B1B24',
+        'light-surface-variant': '#E3E0F4',
+        'light-on-surface-variant': '#464555',
+        'light-outline': '#777587',
+        'light-outline-variant': '#C7C4D8',
+        'dark-primary': '#C3C0FF',
+        'dark-on-primary': '#1D00A5',
+        'dark-primary-container': '#4F46E5',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-primary-soft': '#272448',
+        'dark-on-primary-soft': '#E2DFFF',
+        'dark-secondary': '#C3C0FF',
+        'dark-on-secondary': '#2A276A',
+        'dark-secondary-container': '#322F5C',
+        'dark-on-secondary-container': '#E2DFFF',
+        'dark-tertiary': '#FFB695',
+        'dark-on-tertiary': '#571F00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#5C1414',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-success': '#4ADE80',
+        'dark-on-success': '#052E16',
+        'dark-success-container': '#144229',
+        'dark-on-success-container': '#DCFCE7',
+        'dark-background': '#111018',
+        'dark-on-background': '#E4E1EE',
+        'dark-surface': '#1A1924',
+        'dark-surface-dim': '#111018',
+        'dark-surface-bright': '#393842',
+        'dark-surface-container-lowest': '#0E0D16',
+        'dark-surface-container-low': '#1B1B24',
+        'dark-surface-container': '#232230',
+        'dark-surface-container-high': '#2C2B3B',
+        'dark-surface-container-highest': '#353446',
+        'dark-on-surface': '#E4E1EE',
+        'dark-surface-variant': '#464555',
+        'dark-on-surface-variant': '#C7C4D8',
+        'dark-outline': '#918FA1',
+        'dark-outline-variant': '#3B394B',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body antialiased">
+  <div class="max-w-[420px] mx-auto min-h-screen bg-light-background dark:bg-dark-background flex flex-col">
+
+    <!-- Contextual Task Header -->
+    <header class="sticky top-0 z-10 bg-light-background/95 dark:bg-dark-background/95 border-b border-light-outline-variant/60 dark:border-dark-outline-variant/60 px-page-margin py-3 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <a href="../my-profile-dark/MyProfileDark.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to My Profile" class="min-w-[48px] min-h-[48px] rounded-full bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface inline-flex items-center justify-center transition-colors duration-state-change hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-low">
+          <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+        </a>
+        <h1 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Edit Profile</h1>
+      </div>
+    </header>
+
+    <!-- Main Form Content -->
+    <main class="flex-1 px-page-margin pt-4 pb-8 flex flex-col gap-4">
+
+      <!-- Interactive State Preview Switcher -->
+      <div role="tablist" aria-label="Form UI states" class="rounded-lg bg-light-surface-container dark:bg-dark-surface-container p-1 grid grid-cols-3 gap-1">
+        <button type="button" role="tab" aria-selected="true" data-state-tab="default" onclick="setFormState(&#39;default&#39;)" class="min-h-[40px] px-2 rounded-md bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface shadow-sm font-body text-label-md transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Default</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" data-state-tab="errors" onclick="setFormState(&#39;errors&#39;)" class="min-h-[40px] px-2 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant font-body text-label-md transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Errors</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" data-state-tab="success" onclick="setFormState(&#39;success&#39;)" class="min-h-[40px] px-2 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant font-body text-label-md transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Saved</span>
+        </button>
+      </div>
+
+      <!-- Success Update Alert -->
+      <div id="success-alert" role="status" data-component-id="alert-success" data-component-type="alert" data-component-variant="success" hidden class="rounded-md bg-light-success-container dark:bg-dark-success-container text-light-on-success-container dark:text-dark-on-success-container border border-light-success/30 dark:border-dark-success/30 px-4 py-3 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5">
+          <span class="material-symbols-outlined text-[20px] text-light-success dark:text-dark-success shrink-0" aria-hidden="true">check_circle</span>
+          <span class="font-body text-body-md" data-design-text-token="body-md">Profile updated successfully.</span>
+        </div>
+        <button type="button" onclick="document.getElementById(&#39;success-alert&#39;).hidden = true" aria-label="Dismiss alert" class="min-w-[36px] min-h-[36px] rounded-full inline-flex items-center justify-center hover:bg-light-success/10 dark:hover:bg-dark-success/10">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <!-- Profile Form Card -->
+      <form id="profile-form" novalidate onsubmit="handleSave(event)" class="rounded-lg bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg shadow-sm flex flex-col gap-5">
+
+        <!-- Avatar Header -->
+        <div class="flex items-center gap-4 pb-2 border-b border-light-outline-variant/60 dark:border-dark-outline-variant/60">
+          <button type="button" data-component-id="avatar-editable" data-component-type="avatar" data-component-variant="editable" aria-label="Change profile photo" class="relative w-16 h-16 rounded-full p-0.5 border-2 border-light-primary dark:border-dark-primary bg-light-surface dark:bg-dark-surface shrink-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA8dl2VUSDlFYcXuqI5XROC7FttSoCBucsstHJdSpz_BNl0d3meCoNyF4AwIbH_9A6hqC75n_AqHjNdi9Un3ldCVyE21YZUq1qTWirTWloZsK8JhDxJ2FEzm9T4Cfgu0iH3Zw-i-9CNHkBtsiddpqp1XUA0XiLruB0YzE7yWYUs_3_AlspHnIRuuyV4sgoi4B5fAdhU9nLQdMhvzDQiW0H_kxVldrLHWCU2PvVcnglLma83rcQ08wkW" alt="Maya Lin" class="w-full h-full rounded-full object-cover" data-stitch-original-src="9114dc1f6e9a7975===../../images/student_avatar.jpg">
+            <span class="absolute -bottom-0.5 -right-0.5 w-6 h-6 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container flex items-center justify-center border-2 border-light-surface dark:border-dark-surface" aria-hidden="true">
+              <span class="material-symbols-outlined text-[14px]">photo_camera</span>
+            </span>
+          </button>
+          <div class="flex flex-col">
+            <span class="font-body text-title-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-sm">Profile Photo</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Tap to update JPG or PNG</span>
+          </div>
+        </div>
+
+        <!-- Full Name -->
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+          <span class="font-body text-title-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-sm">Full Name</span>
+          <input id="input-name" type="text" value="Maya Lin" placeholder="Enter your full name" aria-describedby="error-name" class="min-h-[48px] w-full rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container-low px-4 py-3 text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant focus:border-light-primary dark:focus:border-dark-primary focus:ring-2 focus:ring-light-primary/20 dark:focus:ring-dark-primary/20">
+          <span id="error-name" role="alert" hidden class="font-body text-body-sm text-light-error dark:text-dark-error flex items-center gap-1" data-design-text-token="body-sm">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">error</span>
+            <span id="error-name-text">Please enter a valid full name (at least 2 letters).</span>
+          </span>
+        </label>
+
+        <!-- College Name -->
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+          <span class="font-body text-title-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-sm">College Name</span>
+          <input id="input-college" type="text" value="Stanford University" placeholder="Enter your college or university" aria-describedby="error-college" class="min-h-[48px] w-full rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container-low px-4 py-3 text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant focus:border-light-primary dark:focus:border-dark-primary focus:ring-2 focus:ring-light-primary/20 dark:focus:ring-dark-primary/20">
+          <span id="error-college" role="alert" hidden class="font-body text-body-sm text-light-error dark:text-dark-error flex items-center gap-1" data-design-text-token="body-sm">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">error</span>
+            <span>College name is required.</span>
+          </span>
+        </label>
+
+        <!-- Academic Year Dropdown -->
+        <label class="flex flex-col gap-1.5">
+          <span class="font-body text-title-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-sm">Academic Year</span>
+          <select id="input-year" aria-describedby="error-year" class="min-h-[48px] w-full rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container-low px-4 py-3 text-body-md text-light-on-surface dark:text-dark-on-surface focus:border-light-primary dark:focus:border-dark-primary focus:ring-2 focus:ring-light-primary/20 dark:focus:ring-dark-primary/20">
+            <option value>Select academic year</option>
+            <option value="1st">1st Year</option>
+            <option value="2nd">2nd Year</option>
+            <option value="3rd" selected>3rd Year</option>
+            <option value="4th">4th Year</option>
+          </select>
+          <span id="error-year" role="alert" hidden class="font-body text-body-sm text-light-error dark:text-dark-error flex items-center gap-1" data-design-text-token="body-sm">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">error</span>
+            <span>Please select a valid academic year (1st–4th).</span>
+          </span>
+        </label>
+
+        <!-- Technical Skills -->
+        <div class="flex flex-col gap-2">
+          <span class="font-body text-title-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-sm">Technical Skills</span>
+          <div class="flex gap-2">
+            <input id="input-skill" type="text" placeholder="Add a skill (e.g., React)" class="min-h-[48px] flex-1 rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface-container-low px-4 py-3 text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant focus:border-light-primary dark:focus:border-dark-primary focus:ring-2 focus:ring-light-primary/20 dark:focus:ring-dark-primary/20">
+            <button type="button" onclick="addSkill()" class="min-h-[48px] px-4 rounded-md bg-light-primary-soft dark:bg-dark-primary-soft text-light-on-primary-soft dark:text-dark-on-primary-soft border border-light-outline-variant dark:border-dark-outline-variant font-body text-label-lg inline-flex items-center justify-center">
+              <span data-design-text-token="label-lg">Add</span>
+            </button>
+          </div>
+          <div id="skills-container" class="flex flex-wrap gap-2 pt-1">
+            <!-- Populated by script -->
+          </div>
+          <span id="error-skills" role="alert" hidden class="font-body text-body-sm text-light-error dark:text-dark-error flex items-center gap-1" data-design-text-token="body-sm">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">error</span>
+            <span>Add at least one technical skill.</span>
+          </span>
+        </div>
+
+        <!-- Save Profile Button -->
+        <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="mt-1 min-h-[48px] w-full px-6 py-3 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-body text-label-lg inline-flex items-center justify-center gap-2 transition-colors duration-state-change hover:bg-light-primary dark:hover:bg-dark-primary dark:hover:text-dark-on-primary">
+          <span data-design-text-token="label-lg">Save Profile</span>
+        </button>
+
+      </form>
+    </main>
+
+  </div>
+
+  <script>
+    var skills = ['Kotlin', 'Jetpack Compose', 'TypeScript', 'Python', 'Figma', 'SQL'];
+
+    function renderSkills() {
+      var container = document.getElementById('skills-container');
+      container.innerHTML = '';
+      skills.forEach(function(skill, idx) {
+        var span = document.createElement('span');
+        span.setAttribute('data-component-id', 'chip-input');
+        span.setAttribute('data-component-type', 'chip');
+        span.setAttribute('data-component-variant', 'input');
+        span.className = 'min-h-[40px] pl-3.5 pr-1.5 py-1 rounded-full bg-light-primary-soft dark:bg-dark-primary-soft text-light-on-primary-soft dark:text-dark-on-primary-soft border border-light-outline-variant dark:border-dark-outline-variant font-body text-label-md inline-flex items-center gap-1';
+
+        var label = document.createElement('span');
+        label.setAttribute('data-design-text-token', 'label-md');
+        label.textContent = skill;
+
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.setAttribute('aria-label', 'Remove ' + skill);
+        btn.className = 'w-8 h-8 rounded-full inline-flex items-center justify-center hover:bg-light-secondary-container dark:hover:bg-dark-secondary-container text-light-on-primary-soft dark:text-dark-on-primary-soft';
+        btn.innerHTML = '<span class="material-symbols-outlined text-[16px]" aria-hidden="true">close</span>';
+        btn.onclick = function() {
+          skills.splice(idx, 1);
+          renderSkills();
+        };
+
+        span.appendChild(label);
+        span.appendChild(btn);
+        container.appendChild(span);
+      });
+    }
+
+    function addSkill() {
+      var input = document.getElementById('input-skill');
+      var val = input.value.trim();
+      if (val && skills.indexOf(val) === -1) {
+        skills.push(val);
+        input.value = '';
+        renderSkills();
+        document.getElementById('error-skills').hidden = true;
+      }
+    }
+
+    function clearErrors() {
+      ['name', 'college', 'year', 'skills'].forEach(function(field) {
+        document.getElementById('error-' + field).hidden = true;
+      });
+      ['input-name', 'input-college', 'input-year'].forEach(function(id) {
+        var el = document.getElementById(id);
+        el.removeAttribute('aria-invalid');
+        el.classList.remove('border-2', 'border-light-error', 'dark:border-dark-error');
+      });
+    }
+
+    function showError(field, inputId, msg) {
+      var errEl = document.getElementById('error-' + field);
+      errEl.hidden = false;
+      if (msg && field === 'name') {
+        document.getElementById('error-name-text').textContent = msg;
+      }
+      if (inputId) {
+        var el = document.getElementById(inputId);
+        el.setAttribute('aria-invalid', 'true');
+        el.classList.add('border-2', 'border-light-error', 'dark:border-dark-error');
+      }
+    }
+
+    function validateForm() {
+      clearErrors();
+      var valid = true;
+      var name = document.getElementById('input-name').value.trim();
+      var college = document.getElementById('input-college').value.trim();
+      var year = document.getElementById('input-year').value;
+
+      if (!name) {
+        showError('name', 'input-name', 'Full name cannot be empty.');
+        valid = false;
+      } else if (!/^[A-Za-z\s'-]{2,}$/.test(name)) {
+        showError('name', 'input-name', 'Enter a valid name using letters only.');
+        valid = false;
+      }
+
+      if (!college) {
+        showError('college', 'input-college');
+        valid = false;
+      }
+
+      if (['1st', '2nd', '3rd', '4th'].indexOf(year) === -1) {
+        showError('year', 'input-year');
+        valid = false;
+      }
+
+      if (skills.length === 0) {
+        showError('skills', null);
+        valid = false;
+      }
+
+      return valid;
+    }
+
+    function handleSave(e) {
+      e.preventDefault();
+      var alertEl = document.getElementById('success-alert');
+      if (validateForm()) {
+        alertEl.hidden = false;
+        updateTabStyles('success');
+      } else {
+        alertEl.hidden = true;
+        updateTabStyles('errors');
+      }
+    }
+
+    function updateTabStyles(active) {
+      document.querySelectorAll('[data-state-tab]').forEach(function(tab) {
+        var isMatch = tab.getAttribute('data-state-tab') === active;
+        tab.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+        if (isMatch) {
+          tab.className = 'min-h-[40px] px-2 rounded-md bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface shadow-sm font-body text-label-md transition-colors duration-state-change';
+        } else {
+          tab.className = 'min-h-[40px] px-2 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant font-body text-label-md transition-colors duration-state-change';
+        }
+      });
+    }
+
+    function setFormState(state) {
+      updateTabStyles(state);
+      var alertEl = document.getElementById('success-alert');
+      if (state === 'default') {
+        document.getElementById('input-name').value = 'Maya Lin';
+        document.getElementById('input-college').value = 'Stanford University';
+        document.getElementById('input-year').value = '3rd';
+        skills = ['Kotlin', 'Jetpack Compose', 'TypeScript', 'Python', 'Figma', 'SQL'];
+        renderSkills();
+        clearErrors();
+        alertEl.hidden = true;
+      } else if (state === 'errors') {
+        document.getElementById('input-name').value = 'M4y@';
+        document.getElementById('input-college').value = '';
+        document.getElementById('input-year').value = '';
+        skills = [];
+        renderSkills();
+        validateForm();
+        alertEl.hidden = true;
+      } else if (state === 'success') {
+        document.getElementById('input-name').value = 'Maya Lin';
+        document.getElementById('input-college').value = 'Stanford University';
+        document.getElementById('input-year').value = '3rd';
+        skills = ['Kotlin', 'Jetpack Compose', 'TypeScript', 'Python', 'Figma', 'SQL'];
+        renderSkills();
+        clearErrors();
+        alertEl.hidden = false;
+      }
+    }
+
+    renderSkills();
+  </script>
+
+
+</body></html>
